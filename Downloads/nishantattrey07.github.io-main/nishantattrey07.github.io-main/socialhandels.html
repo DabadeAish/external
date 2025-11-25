@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Social Media</title>
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      background-color: #f0f0f0;
+      font-family: Arial, sans-serif;
+    }
+
+    .heading {
+      text-align: center;
+      padding: 20px;
+    }
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: row; /* Stack elements vertically */
+    }
+
+    .social-container {
+      text-align: center;
+      padding: 20px;
+      background-color: #fff;
+      
+      width: fit-content;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.26);
+      margin: 10px;
+      z-index: 1;
+    }
+    .social-container:hover {
+      box-shadow: 0 0 15px rgba(33,33,33,.2);
+      cursor: pointer;
+      z-index: 0;
+    }
+
+    .social-link {
+      display: block;
+      margin: 10px 0;
+      font-size: 18px;
+      text-decoration: none;
+      color: #333;
+      transition: color 0.3s;
+    }
+
+    
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="heading">
+    <h1>Social Media</h1>
+  </div>
+  <div class="container">
+    <div class="social-container">
+     <a class="social-link" href="https://github.com/nishantattrey07" target="_blank">
+  <img src="img/github-logo.png" alt="github" style="width: 64px; height: 64px;">
+</a>
+
+    </div>
+    <div class="social-container">
+      <a class="social-link" href="https://www.linkedin.com/in/nishant-attrey-0bb332255/" target="_blank">
+  <img src="img/linkedin.png" alt="linkedin" style="width: 64px; height: 64px;">
+</a>
+
+    </div>
+    <div class="social-container">
+      <a class="social-link" href="https://www.instagram.com/_nishantattrey/" target="_blank"><img src="img/instagram.png" alt="instagram" style="width: 64px; height: 64px;"></a>
+    </div>
+    <div class="social-container">
+      <a class="social-link" href="mailto:nishantattrey07@gmail.com"><img src="img/mail.png" alt="email" style="width: 64px; height: 64px;"></a>
+    </div>
+  </div>
+</body>
+</html>
